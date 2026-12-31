@@ -1,0 +1,14 @@
+-- In Power BI Desktop, name the imported table Pairs.
+-- Select New measure separately for each formula below.
+
+Average r = AVERAGE(Pairs[Correlation])
+
+Unique pairs = DISTINCTCOUNT(Pairs[PairID])
+
+Stocks = DISTINCTCOUNT(Pairs[Ticker])
+
+Same sector r = CALCULATE([Average r], Pairs[PairType] = "Same sector")
+
+Cross sector r = CALCULATE([Average r], Pairs[PairType] = "Different sectors")
+
+Gap = [Same sector r] - [Cross sector r]

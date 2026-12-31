@@ -1,0 +1,6 @@
+473 tickers | 457 classified | 16 unmatched
+Review unmatched symbols: AES, ARE, AVB, BLDR, CAG, CPB, EA, EPAM, EQR, MOS, POOL, PSKY, TAP, TECH, TTD, WBD
+111,628 original pairs | 104,196 matched | 7,432 excluded
+208,392 directed rows in Pairs.csv | 104,196 distinct PairIDs
+Different sectors: 92,602 unique pairs, average correlation 0.404644
+Same sector: 11,594 unique pairs, average correlation 0.497478

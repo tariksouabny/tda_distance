@@ -1,0 +1,122 @@
+Sector,PeerSector,UniquePairs,MeanCorrelation
+Communication Services,Communication Services,120,0.352101
+Communication Services,Consumer Discretionary,720,0.385705
+Communication Services,Consumer Staples,496,0.305113
+Communication Services,Energy,320,0.394424
+Communication Services,Financials,1152,0.414704
+Communication Services,Health Care,880,0.355096
+Communication Services,Industrials,1168,0.398639
+Communication Services,Information Technology,1056,0.412185
+Communication Services,Materials,352,0.35362
+Communication Services,Real Estate,448,0.334397
+Communication Services,Utilities,464,0.323193
+Consumer Discretionary,Communication Services,720,0.385705
+Consumer Discretionary,Consumer Discretionary,990,0.421706
+Consumer Discretionary,Consumer Staples,1395,0.303843
+Consumer Discretionary,Energy,900,0.430034
+Consumer Discretionary,Financials,3240,0.446816
+Consumer Discretionary,Health Care,2475,0.383323
+Consumer Discretionary,Industrials,3285,0.447786
+Consumer Discretionary,Information Technology,2970,0.445966
+Consumer Discretionary,Materials,990,0.401268
+Consumer Discretionary,Real Estate,1260,0.341024
+Consumer Discretionary,Utilities,1305,0.33409
+Consumer Staples,Communication Services,496,0.305113
+Consumer Staples,Consumer Discretionary,1395,0.303843
+Consumer Staples,Consumer Staples,465,0.347651
+Consumer Staples,Energy,620,0.34516
+Consumer Staples,Financials,2232,0.373369
+Consumer Staples,Health Care,1705,0.299777
+Consumer Staples,Industrials,2263,0.333693
+Consumer Staples,Information Technology,2046,0.304642
+Consumer Staples,Materials,682,0.329421
+Consumer Staples,Real Estate,868,0.406453
+Consumer Staples,Utilities,899,0.4057
+Energy,Communication Services,320,0.394424
+Energy,Consumer Discretionary,900,0.430034
+Energy,Consumer Staples,620,0.34516
+Energy,Energy,190,0.580495
+Energy,Financials,1440,0.45607
+Energy,Health Care,1100,0.385088
+Energy,Industrials,1460,0.46167
+Energy,Information Technology,1320,0.429541
+Energy,Materials,440,0.412406
+Energy,Real Estate,560,0.348099
+Energy,Utilities,580,0.365295
+Financials,Communication Services,1152,0.414704
+Financials,Consumer Discretionary,3240,0.446816
+Financials,Consumer Staples,2232,0.373369
+Financials,Energy,1440,0.45607
+Financials,Financials,2556,0.541246
+Financials,Health Care,3960,0.425924
+Financials,Industrials,5256,0.485763
+Financials,Information Technology,4752,0.48282
+Financials,Materials,1584,0.458135
+Financials,Real Estate,2016,0.38482
+Financials,Utilities,2088,0.415447
+Health Care,Communication Services,880,0.355096
+Health Care,Consumer Discretionary,2475,0.383323
+Health Care,Consumer Staples,1705,0.299777
+Health Care,Energy,1100,0.385088
+Health Care,Financials,3960,0.425924
+Health Care,Health Care,1485,0.414352
+Health Care,Industrials,4015,0.417547
+Health Care,Information Technology,3630,0.406498
+Health Care,Materials,1210,0.391464
+Health Care,Real Estate,1540,0.313582
+Health Care,Utilities,1595,0.303416
+Industrials,Communication Services,1168,0.398639
+Industrials,Consumer Discretionary,3285,0.447786
+Industrials,Consumer Staples,2263,0.333693
+Industrials,Energy,1460,0.46167
+Industrials,Financials,5256,0.485763
+Industrials,Health Care,4015,0.417547
+Industrials,Industrials,2628,0.509075
+Industrials,Information Technology,4818,0.481063
+Industrials,Materials,1606,0.452301
+Industrials,Real Estate,2044,0.381224
+Industrials,Utilities,2117,0.351305
+Information Technology,Communication Services,1056,0.412185
+Information Technology,Consumer Discretionary,2970,0.445966
+Information Technology,Consumer Staples,2046,0.304642
+Information Technology,Energy,1320,0.429541
+Information Technology,Financials,4752,0.48282
+Information Technology,Health Care,3630,0.406498
+Information Technology,Industrials,4818,0.481063
+Information Technology,Information Technology,2145,0.518237
+Information Technology,Materials,1452,0.413421
+Information Technology,Real Estate,1848,0.32826
+Information Technology,Utilities,1914,0.306856
+Materials,Communication Services,352,0.35362
+Materials,Consumer Discretionary,990,0.401268
+Materials,Consumer Staples,682,0.329421
+Materials,Energy,440,0.412406
+Materials,Financials,1584,0.458135
+Materials,Health Care,1210,0.391464
+Materials,Industrials,1606,0.452301
+Materials,Information Technology,1452,0.413421
+Materials,Materials,231,0.457747
+Materials,Real Estate,616,0.364597
+Materials,Utilities,638,0.371199
+Real Estate,Communication Services,448,0.334397
+Real Estate,Consumer Discretionary,1260,0.341024
+Real Estate,Consumer Staples,868,0.406453
+Real Estate,Energy,560,0.348099
+Real Estate,Financials,2016,0.38482
+Real Estate,Health Care,1540,0.313582
+Real Estate,Industrials,2044,0.381224
+Real Estate,Information Technology,1848,0.32826
+Real Estate,Materials,616,0.364597
+Real Estate,Real Estate,378,0.578081
+Real Estate,Utilities,812,0.526236
+Utilities,Communication Services,464,0.323193
+Utilities,Consumer Discretionary,1305,0.33409
+Utilities,Consumer Staples,899,0.4057
+Utilities,Energy,580,0.365295
+Utilities,Financials,2088,0.415447
+Utilities,Health Care,1595,0.303416
+Utilities,Industrials,2117,0.351305
+Utilities,Information Technology,1914,0.306856
+Utilities,Materials,638,0.371199
+Utilities,Real Estate,812,0.526236
+Utilities,Utilities,406,0.649261
