@@ -1,0 +1,21 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*venv/
+env/
+.env/
+
+# Generated analysis files
+*.sqlite
+*.sqlite3
+*.db
+/outputs/logs/
+/outputs/**/*.csv
+/sector_analytics/output/
+
+# Local exercises and the redundant copy of the pipeline matrix
+/sector_analytics/START_HERE.md
+/sector_analytics/practice.py
+/sector_analytics/practice.sql
+/sector_analytics/inputs/distance_matrix.csv

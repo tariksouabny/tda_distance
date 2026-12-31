@@ -8,6 +8,7 @@ from contextlib import closing
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / 'inputs'
+MATRIX = ROOT.parent / 'data' / 'processed' / 'distance_matrix.csv'
 OUT = ROOT / 'output'
 
 
@@ -22,9 +23,9 @@ def load():
         raise ValueError('Missing company ticker or sector.')
     if len({k for k, _ in companies}) != len(companies):
         raise ValueError('Duplicate sector key after ticker normalization.')
-    with (SRC / 'distance_matrix.csv').open(encoding='utf-8-sig', newline='') as fh:
+    with MATRIX.open(encoding='utf-8-sig', newline='') as fh:
         reader = csv.reader(fh)
-        keys = [key(x) for x in next(reader)[1:]]
+        keys = [key(x) for x in next(reader, [])[1:]]
         if len(keys) < 2 or not all(keys) or len(keys) != len(set(keys)):
             raise ValueError('Expected at least two distinct nonblank tickers.')
         matrix = {}
@@ -86,8 +87,16 @@ def build():
                    'Review unmatched symbols: ' + ', '.join(misses),
                    f'{total:,} original pairs | {kept:,} matched | {total-kept:,} excluded',
                    f'{rows:,} directed rows in Pairs.csv | {distinct:,} distinct PairIDs']
-        for label, count, r in db.execute('SELECT pair_type,COUNT(*),AVG(correlation) FROM matched GROUP BY pair_type'):
+        averages = {}
+        for label, count, r in db.execute('SELECT pair_type, COUNT(*), AVG(correlation) FROM matched GROUP BY pair_type'):
+            averages[label] = r
             summary.append(f'{label}: {count:,} unique pairs, average correlation {r:.6f}')
+        within = averages.get('Same sector')
+        cross = averages.get('Different sectors')
+        if within is not None and cross:
+            summary.append(f'Sector premium: {(within - cross) / cross:.2%}')
+        else:
+            summary.append('Sector premium: undefined')
         export(db, 'unmatched.csv', missing)
         export(db, 'Pairs.csv', 'SELECT * FROM powerbi')
         export(db, 'sector_check.csv', """SELECT Sector, PeerSector, COUNT(DISTINCT PairID) AS UniquePairs,
