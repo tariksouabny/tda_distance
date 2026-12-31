@@ -1,0 +1,37 @@
+-- Create each measure separately in the imported Pairs table.
+-- The matrix, chart and peer table use the current ticker selection.
+Average Correlation = AVERAGE(Pairs[Correlation])
+
+-- The cards ignore the focus ticker. Each unordered pair has two rows.
+Total Stocks =
+CALCULATE(
+    DISTINCTCOUNT(Pairs[Ticker]),
+    REMOVEFILTERS(Pairs[Ticker])
+)
+
+Unique Pairs =
+CALCULATE(
+    DISTINCTCOUNT(Pairs[PairID]),
+    REMOVEFILTERS(Pairs[Ticker])
+)
+
+Within Sector =
+CALCULATE(
+    [Average Correlation],
+    Pairs[PairType] = "Same sector",
+    REMOVEFILTERS(Pairs[Ticker])
+)
+
+Cross Sector =
+CALCULATE(
+    [Average Correlation],
+    Pairs[PairType] = "Different sectors",
+    REMOVEFILTERS(Pairs[Ticker])
+)
+
+-- Format as a percentage. DIVIDE returns blank for a zero denominator.
+Sector Premium =
+DIVIDE(
+    [Within Sector] - [Cross Sector],
+    [Cross Sector]
+)
